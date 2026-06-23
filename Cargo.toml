@@ -1,0 +1,12 @@
+[package]
+name = "av1_converter"
+description = "Automatically converts videos you drop into a folder to AV1 & Opus 2.0"
+authors = ["M336"]
+version = "1.0.0"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+dotenv = "0.15.0"
+essi-ffmpeg = "0.3.0"
+tokio = "1.52.3"
